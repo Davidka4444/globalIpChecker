@@ -31,7 +31,7 @@ jobs:
       - name: Настройка python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.14'
+          python-version: '3.13'
 
       - name: Установка Python-зависимостей
         run: |

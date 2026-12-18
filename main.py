@@ -14,9 +14,9 @@ parser = argparse.ArgumentParser(
     description="Утилита для определения серого/белого IP"
 )
 
-parser.add_argument("-s", "--server-timeout", type=float, default=10.0)
-parser.add_argument("-p", "--port", type=int, default=5781)
-parser.add_argument("-c", "--no-censored", action="store_true")
+parser.add_argument("-s", "--server-timeout", help="Таймаут тестового сервера", type=float, default=10.0)
+parser.add_argument("-p", "--port", help="Порт тестового сервера", type=int, default=5781)
+parser.add_argument("-c", "--no-censored", help="Не скрывать IP", action="store_true")
 
 args = parser.parse_args()
 
