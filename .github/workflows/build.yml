@@ -41,7 +41,7 @@ jobs:
 
       - name: Compile with Pyinstaller
         run: |
-          python -m pyinstaller --onefile main.py --distpath .
+          pyinstaller --onefile main.py --distpath .
 
       - name: Upload artifact
         uses: actions/upload-artifact@v4
